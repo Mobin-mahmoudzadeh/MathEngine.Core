@@ -1,31 +1,29 @@
-# MathEngine.Core
+# MathEngine Core
 
-An open-source, zero-dependency C# class library designed for manual mathematical computations, including exponentiation, roots, and logarithms—built without relying on framework primitives like `Math.Pow` or `Math.Sqrt`.
+`MathEngine.Core` is a professional, high-performance, zero-dependency C# mathematical kernel designed as a scalable foundation for scientific computing. 
 
----
-
-## Overview
-
-`MathEngine.Core` is an R&D-focused class library built to explore low-level numerical computing, algorithm design, and software architecture in .NET. By implementing mathematical functions from scratch using basic arithmetic operations, this library prioritizes algorithmic transparency and execution efficiency.
+Rather than relying on high-level wrapper functions, this library is built from the ground up using a **bottom-up architectural approach**, prioritizing fundamental math primitives, robust numerical stability, and clean modular boundaries.
 
 ---
 
-## Development Roadmap
+## 🏗️ Architectural Vision
 
-| Phase | Module | Scope | Status |
+The ecosystem follows a **Core-and-Satellites Architecture**:
+1. **The Kernel (`MathEngine.Core`)**: Manages absolute minimum primitives, bounds, basic set theory, and elementary number theory. It remains strictly zero-dependency and stateless.
+2. **Satellite Libraries (Future Extensions)**: Advanced domains (such as linear algebra, advanced number theory, and analytical functions like logarithms and powers) will be built as dedicated companion libraries depending on this core kernel.
+
+---
+
+## 🗺️ Development Roadmap (v0.x Core Series)
+
+| Version | Module / Focus | Description | Status |
 | :--- | :--- | :--- | :--- |
-| **V.0.1.0** | Exponents & Basic Roots | Integer powers ($a^b$, $a^0$, $a^{-b}$) and manual square/cube roots | 🟢 Released |
-| V0.2.0 | Self-Sufficiency & Roots | Numerical root algorithms (Newton-Raphson, $n$-th root) without framework dependencies | 🟡 In Progress |
+| **v0.1.0** | Primitives & Bounds | Basic utilities (`Abs`, `Sign`, `Min`, `Max`, `Clamp`, `Floor`, `Ceiling`, and `Epsilon`). | 🚧 **In Progress** |
+| **v0.2.0** | Basic Set Operations | Finite set theory operations (Membership, Union, Intersection, Difference). | ⏳ Planned |
+| **v0.3.0** | Elementary Number Theory | Divisibility, Euclidean Algorithm (`GCD`), `LCM`, and `Factorial`. | ⏳ Planned |
+| **v0.4.0** | Integer Power & Safety | Integer exponentiation and strict boundary safety checks. | ⏳ Planned |
+| **v0.5.0** | Performance & AOT Prep | Memory optimizations with `Span<T>` and Native AOT readiness. | ⏳ Planned |
 
----
-
-## Architecture
-
-This solution follows a decoupled design pattern:
-- **`MathEngine.Core` (Class Library):** Contains all mathematical logic, guard clauses, and calculation services.
-- **`MathEngine.Runner` (Console App):** Serves as an interactive harness for manual testing and verification.
-
----
 
 ## License
 
