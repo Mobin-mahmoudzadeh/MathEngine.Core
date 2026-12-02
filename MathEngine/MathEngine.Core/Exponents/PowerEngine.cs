@@ -1,4 +1,0 @@
-﻿namespace Math.Engine.Core
-{
-   
-}
