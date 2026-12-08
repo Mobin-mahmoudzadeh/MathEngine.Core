@@ -13,4 +13,15 @@ public static class MathBounds
             return y;
         }
     }
+    public static double Max(double x, double y)
+    {
+        if (x > y)
+        {
+            return x;
+        }
+        else
+        {
+            return y;
+        }
+    }
 }
