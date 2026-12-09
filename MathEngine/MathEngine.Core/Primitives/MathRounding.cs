@@ -15,4 +15,18 @@ public  static class MathRounding
             return wholePart;
         }
     }
+
+    public static double Ceiling(double value)
+    {
+        long wholepart = (long)value;
+        
+        if(value > wholepart)
+        {
+            return wholepart + 1;
+        }
+        else
+        {
+            return wholepart;
+        }
+    }
 }
