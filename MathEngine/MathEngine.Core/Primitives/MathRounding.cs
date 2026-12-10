@@ -29,4 +29,10 @@ public  static class MathRounding
             return wholepart;
         }
     }
+    
+    public static double Truncate(double value)
+    {
+        long wholePart = (long)value;
+        return wholePart;
+    }
 }
