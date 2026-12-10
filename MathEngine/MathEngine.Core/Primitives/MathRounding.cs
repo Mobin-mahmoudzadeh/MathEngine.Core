@@ -35,4 +35,34 @@ public  static class MathRounding
         long wholePart = (long)value;
         return wholePart;
     }
+    
+    public static double Round(double value)
+    {
+      long wholePart = (long)value;
+      double fractionalPart = value - wholePart;
+
+      if (value >= 0)
+      {
+          if (fractionalPart >= 0.5)
+          {
+              return wholePart + 1;
+          }
+          else
+          {
+              return wholePart;
+          }
+      }
+      else
+      {
+          if(fractionalPart <= -0.5)
+          {
+              return wholePart - 1;
+          }
+          else
+          {
+              return wholePart;
+          }
+      }
+    }
+
 }
